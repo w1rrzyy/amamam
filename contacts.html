@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Fashion Store</title>
+    <link rel="stylesheet" href="./CSS/Bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-shopping-bag me-2"></i>Fashion Store
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">О компании</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="team.html">Команда</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Продукты</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <div class="bg-dark text-white py-5">
+        <div class="container text-center py-4">
+            <h1 class="display-4 fw-bold">Свяжитесь с нами</h1>
+            <p class="lead">Мы всегда рады помочь вам с любыми вопросами</p>
+        </div>
+    </div>
+
+    
+    <section class="py-5">
+        <div class="container py-4">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4">
+                        <div class="mb-3">
+                            <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                                <i class="fas fa-phone fa-2x"></i>
+                            </div>
+                        </div>
+                        <h5 class="mb-3">Телефон</h5>
+                        <p class="text-muted mb-2">Звоните нам с 9:00 до 21:00</p>
+                        <a href="tel:+77271234567" class="text-decoration-none">
+                            <p class="fw-bold text-primary mb-1">+7 (727) 123-45-67</p>
+                        </a>
+                        <a href="tel:+77001234567" class="text-decoration-none">
+                            <p class="fw-bold text-primary">+7 (700) 123-45-67</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4">
+                        <div class="mb-3">
+                            <div class="bg-success text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                                <i class="fas fa-envelope fa-2x"></i>
+                            </div>
+                        </div>
+                        <h5 class="mb-3">Email</h5>
+                        <p class="text-muted mb-2">Напишите нам в любое время</p>
+                        <a href="mailto:info@fashionstore.kz" class="text-decoration-none">
+                            <p class="fw-bold text-primary mb-1">info@fashionstore.kz</p>
+                        </a>
+                        <a href="mailto:support@fashionstore.kz" class="text-decoration-none">
+                            <p class="fw-bold text-primary">support@fashionstore.kz</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4">
+                        <div class="mb-3">
+                            <div class="bg-warning text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                                <i class="fas fa-map-marker-alt fa-2x"></i>
+                            </div>
+                        </div>
+                        <h5 class="mb-3">Адрес</h5>
+                        <p class="text-muted mb-2">Посетите наш офис</p>
+                        <p class="fw-bold text-primary mb-1">г. Алматы</p>
+                        <p class="fw-bold text-primary">ул. Абая 150, офис 301</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h3 class="mb-4">Отправьте нам сообщение</h3>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Ваше имя *</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Телефон</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Тема обращения *</label>
+                                    <select class="form-select" id="subject" required>
+                                        <option value="">Выберите тему</option>
+                                        <option value="order">Вопрос о заказе</option>
+                                        <option value="product">Вопрос о товаре</option>
+                                        <option value="delivery">Доставка</option>
+                                        <option value="return">Возврат товара</option>
+                                        <option value="cooperation">Сотрудничество</option>
+                                        <option value="other">Другое</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Сообщение *</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <div class="form-check mb-3">
+                                    <input class="form-check-input" type="checkbox" id="agreement" required>
+                                    <label class="form-check-label" for="agreement">
+                                        Я согласен с <a href="#">политикой конфиденциальности</a>
+                                    </label>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-paper-plane me-2"></i>Отправить сообщение
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body p-4">
+                            <h4 class="mb-4"><i class="fas fa-clock me-2 text-primary"></i>Часы работы</h4>
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <p class="mb-1 fw-semibold">Понедельник - Пятница</p>
+                                    <p class="text-muted">9:00 - 21:00</p>
+                                </div>
+                                <div class="col-6">
+                                    <p class="mb-1 fw-semibold">Суббота - Воскресенье</p>
+                                    <p class="text-muted">10:00 - 20:00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body p-4">
+                            <h4 class="mb-4"><i class="fas fa-share-alt me-2 text-primary"></i>Социальные сети</h4>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="btn btn-outline-primary btn-lg">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-danger btn-lg">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-info btn-lg">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-success btn-lg">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-primary btn-lg">
+                                    <i class="fab fa-telegram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h4 class="mb-3"><i class="fas fa-question-circle me-2 text-primary"></i>Часто задаваемые вопросы</h4>
+                            <div class="accordion" id="faqAccordion">
+                                <div class="accordion-item border-0 mb-2">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                            Как оформить заказ?
+                                        </button>
+                                    </h2>
+                                    <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            Выберите товар, добавьте в корзину и следуйте инструкциям на странице оформления заказа.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item border-0 mb-2">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                            Какие способы оплаты?
+                                        </button>
+                                    </h2>
+                                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            Мы принимаем оплату наличными при получении, банковскими картами и через электронные кошельки.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item border-0">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                            Сколько длится доставка?
+                                        </button>
+                                    </h2>
+                                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            По Алматы - 1-2 дня, по другим городам Казахстана - 3-5 дней.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="py-5 bg-light">
+        <div class="container py-4">
+            <h2 class="text-center mb-5 fw-bold">Как нас найти</h2>
+            <div class="row">
+                <div class="col-12">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-0">
+                            
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2906.353895890891!2d76.92532631550478!3d43.238293079139456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38836e7d16c5cbab%3A0x3d44668fad986d76!2z0YPQu9C40YbQsCDQkNCx0LDRjyAxNTAsINCQ0LvQvNCw0YLRiiwg0JrQsNC30LDRhdGB0YLQsNC9!5e0!3m2!1sru!2skz!4v1234567890123!5m2!1sru!2skz" 
+                                width="100%" 
+                                height="450" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                    
+                    <div class="row mt-4 g-4">
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <h5 class="mb-3"><i class="fas fa-store me-2 text-primary"></i>Главный офис</h5>
+                                    <p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-2"></i>г. Алматы, ул. Абая 150, офис 301</p>
+                                    <p class="text-muted mb-2"><i class="fas fa-phone me-2"></i>+7 (727) 123-45-67</p>
+                                    <p class="text-muted mb-0"><i class="fas fa-clock me-2"></i>Пн-Пт: 9:00 - 21:00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <h5 class="mb-3"><i class="fas fa-warehouse me-2 text-primary"></i>Склад и пункт выдачи</h5>
+                                    <p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-2"></i>г. Алматы, ул. Толе би 89</p>
+                                    <p class="text-muted mb-2"><i class="fas fa-phone me-2"></i>+7 (700) 123-45-67</p>
+                                    <p class="text-muted mb-0"><i class="fas fa-clock me-2"></i>Пн-Вс: 10:00 - 20:00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="bg-dark text-white py-5">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h3 class="mb-3">Подпишитесь на нашу рассылку</h3>
+                    <p class="text-light mb-0">Получайте первыми информацию о новинках, акциях и специальных предложениях</p>
+                </div>
+                <div class="col-lg-6">
+                    <form class="row g-2">
+                        <div class="col-md-8">
+                            <input type="email" class="form-control form-control-lg" placeholder="Введите ваш email">
+                        </div>
+                        <div class="col-md-4">
+                            <button type="submit" class="btn btn-primary btn-lg w-100">Подписаться</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="mb-3"><i class="fas fa-shopping-bag me-2"></i>Fashion Store</h5>
+                    <p class="text-muted">Ваш надежный партнер в мире модной одежды с 2020 года.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="text-white"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="mb-3">Компания</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="about.html" class="text-muted text-decoration-none">О нас</a></li>
+                        <li class="mb-2"><a href="team.html" class="text-muted text-decoration-none">Команда</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Вакансии</a></li>
+                        <li class="mb-2"><a href="contacts.html" class="text-muted text-decoration-none">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="mb-3">Покупателям</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Доставка</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Оплата</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Возврат</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h6 class="mb-3">Контакты</h6>
+                    <ul class="list-unstyled text-muted">
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i>+7 (727) 123-45-67</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i>info@fashionstore.kz</li>
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i>г. Алматы, ул. Абая 150</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3 border-secondary">
+            <div class="text-center text-muted">
+                <p class="mb-0">&copy; 2025 Fashion Store. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
